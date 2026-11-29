@@ -5,6 +5,15 @@
 .DS_Store
 Thumbs.db
 
+# Artefak build dan cache Flutter. .gitignore di dalam tiap folder Flutter
+# seharusnya sudah menangkapnya, tapi pola di sini jadi jaring pengaman
+# kalau ada yang lolos (misalnya build/ di dalam modul android).
+**/build/
+**/.dart_tool/
+**/.flutter-plugins-dependencies
+**/supabase/.temp/
+**/android/local.properties
+
 # Catatan: dokumen di docs/ SENGAJA tidak di-ignore. Repo ini proyek
 # kelompok, jadi CONTEXT/PLAN/PROGRESS/PENGEMBANGAN-UI dan laporan di
 # docs/referensi/ harus bisa dibaca semua anggota.
